@@ -88,6 +88,7 @@ In CMake:
 ![CMake Variables](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
 
 # Step 3: Build and Install OpenFrames
+In Visual Studio (See **Figure 4**)
 
-
+1. **File** -> **Open Project** and navigate to `[OF-Folder]
 
