@@ -99,8 +99,8 @@ In Visual Studio (See **Figure 4**)
 5. Confirm that the `ofsplitwindow` executable is in `[OF_FOLDER]\OpenFrames-Windows-install\bin` (see **Figure 5**)
 
 **Figure 4** : MS Visual Studio
-![MS Visual Studio](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
+![MS Visual Studio](https://github.com/ravidavi/OpenFrames/wiki/images/testOF1.png)
 
 **Figure 5** : Browse to locate `ofsplitwindow`
-![Browse to locate ofsplitwindow](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
+![Browse to locate ofsplitwindow](https://github.com/ravidavi/OpenFrames/wiki/images/testOF2.png)
 
