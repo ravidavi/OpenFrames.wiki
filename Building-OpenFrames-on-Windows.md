@@ -104,3 +104,23 @@ In Visual Studio (See **Figure 4**)
 **Figure 5** : Browse to locate `ofsplitwindow`
 ![Browse to locate ofsplitwindow](https://github.com/ravidavi/OpenFrames/wiki/images/testOF2.png)
 
+# Step 4: Test OpenFrames
+In System Properties:
+
+1. Select the **Advanced** tab on your Windows machine.
+2. Click on **Environment Variables** button (see **Figure 6**)
+3. Edit `Path` under **User Variables**. If `Path` doesn't exist, then create it. (see **Figure 7**)
+4. Add `[OF_FOLDER]\OpenFrames-Windows-install\bin` to the Path by clicking **Edit** once **Path** is selected. Add the path as a new line in the table.
+5. Create a new user environment variable named `OSG_FILE_PATH`, and set its value to `[OF_FOLDER]\install`. This will allow OpenFrames demos to find their resources (images, models, etc.). If `OSG_FILE_PATH` variable already exists, then append the new value to its end by clicking **Edit** and adding a path as a new ling in the table.
+6. Click **OK** to close the editor dialog
+7. Click **OK** to close the **Environment Variables** dialog
+8. Open a new terminal (so the above changes can take effect), change directory to `[OF_FOLDER]\OpenFrames-Windows-install\bin` and type `ofsplitwindow`. It should bring up a window where the top half has satellites orbiting the Earth, and the bottom half has a 3D time-history plot of one of the satellites.
+
+**Figure 6** : Environment Variables
+![Environment Variables](https://github.com/ravidavi/OpenFrames/wiki/images/envVar.png)
+
+**Figure 7** : Environment Variables
+![Environment Variables](https://github.com/ravidavi/OpenFrames/wiki/images/envVar2.png)
+
+Congratulations, OpenFrames is now build and installed.
+
