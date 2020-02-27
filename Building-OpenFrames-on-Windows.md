@@ -63,7 +63,7 @@ In CMake:
 - click **Finish**
 
 **Figure 1**
-![]()
+![Figure 1]()
 
 **Figure 2**
 ![]()
