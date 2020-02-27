@@ -8,7 +8,7 @@ This wiki is currently under construction. Please check back soon!
 ## Build Instructions
 - [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames)
 
-For tutorials on programming with OpenFrames see the following:
+## Programming Tutorials
 - [Writing Your First OpenFrames Program]()
 - [Loading Object Models into OpenFrames]()
 - [HUD-type Text in OpenFrames]()
