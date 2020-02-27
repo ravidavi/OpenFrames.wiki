@@ -1,4 +1,4 @@
-## Overview
+# Overview
 The OpenFrames build process can be broken down into four main steps:
 
 1. Download and configure the dependencies
@@ -10,7 +10,7 @@ The first two steps are generally "one-time" processes that are performed immedi
 
 Below are step-by-step instructions on how to perform the aforementioned steps along with the background requirements that are needed before beginning.
 
-## Dependencies
+# Step 1: Dependencies
 ### [OpenSceneGraph](http://www.openscenegraph.org/)
 - [Building OpenSceneGraph in Windows wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Windows/)
 
@@ -31,4 +31,41 @@ a command line linux style shell and with git support or GUI based (runs over in
 ### (Optional) [Winteracter Open Motif](http://www.winteracter.com/macmotif.htm)
 - used if you want to to build the Winteracter demo
 - download the latest static library for your architecture (32 or 64-bit) and place it in a convenient location
-- it is recommended to place it in the Winteracter lib directory (e.g. lib.ifi64) next to the existing Winteracter libraries
+- it is recommended to place it in the Winteracter lib directory (e.g. `lib.ifi64`) next to the existing Winteracter libraries
+
+### Download OpenFrames
+- get the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
+- when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
+- the root OpenFrames folder will be referred to as `[OF-Folder]` on this page
+
+
+# Step 2: Setup OpenFrames Build System
+The following steps correspond to the numbered arrows in **Figure 1** below.
+
+In CMake:
+1. Specify `[OF_FOLDER]` as the Source Code location.
+2. Specify `[OF_FOLDER]\Win64build` as the Build Binaries location.
+- *Note: CMake makes slashes forward slashes*
+3. Click **Add Entry** and specify the following:
+- `Name` = `OSG_DIR`
+- `Type` = `PATH`
+- `Value` = Path to your `[OSG-Folder]\install` directory
+- `Description` = empty
+4. (Optional) If you want to build the Winteracter example, click **Add Entry** and specify the following:
+- `Name` = `WINTER_ROOT`
+- `Type` = `PATH`
+- `Value` = Path to your Winteracter `\wint` directory, eg: `C:\Users\John\Documents\wint`
+- `Description` = empty
+5. Press the **Configure** button
+- say **Ok** if you are asked to create the `build` folder
+- verify the default generator choice (Visual Studio 12 2013 Win64 in our case) or choose a different one
+- check **Use default native compiler** (See **Figure 2**)
+- click **Finish**
+
+**Figure 1**
+![]()
+
+**Figure 2**
+![]()
+
+
