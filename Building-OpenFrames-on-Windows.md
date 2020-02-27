@@ -36,7 +36,7 @@ a command line linux style shell and with git support or GUI based (runs over in
 ### Download OpenFrames
 - get the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
 - when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
-- the root OpenFrames folder will be referred to as `[OF-Folder]` on this page
+- the root OpenFrames folder will be referred to as `[OF_FOLDER]` on this page
 
 
 # Step 2: Setup OpenFrames Build System
@@ -49,7 +49,7 @@ In CMake:
 3. Click **Add Entry** and specify the following:
 - `Name` = `OSG_DIR`
 - `Type` = `PATH`
-- `Value` = Path to your `[OSG-Folder]\install` directory
+- `Value` = Path to your `[OSG_FOLDER]\install` directory
 - `Description` = empty
 4. (Optional) If you want to build the Winteracter example, click **Add Entry** and specify the following:
 - `Name` = `WINTER_ROOT`
@@ -75,7 +75,7 @@ In CMake:
 6. Set CMake variables
 - the configure process sets up build variables that can be modified before generating the actual build system
 - the variable list can be organized by clicking the **Grouped** button. Set the following variables: (See Figure 3)
-    - `CMAKE_INSTALL_PREFIX` = `[OF-Folder]\OpenFrames-Windows-install`
+    - `CMAKE_INSTALL_PREFIX` = `[OF_FOLDER]\OpenFrames-Windows-install`
     - Select `OF_FORTRAN_MODULE` to build the Fortran interface and Winteracter example
     - (Optional) Use `CMAKE_LIBRARY_PATH` to specify the directory containing Open Motif (`libXm`) if you are building the Winteracter example, only needed if you did NOT place `libXm` next to the installed Winteracter libraries
 
@@ -90,5 +90,17 @@ In CMake:
 # Step 3: Build and Install OpenFrames
 In Visual Studio (See **Figure 4**)
 
-1. **File** -> **Open Project** and navigate to `[OF-Folder]
+1. **File** -> **Open Project** and navigate to `[OF_FOLDER]\Win64build` folder. Choose `OpenFrames.sln` and click **Open**
+2. The **Solution Explorer** windows will have **ALL_BUILD** selected
+3. By default the **Debug** build solution may be selected. Choose the **Release** build solution and perform build. (**Build** -> **Build Solution**)
+4. Once the build is complete perform the installation:
+- within **Solution Explorer** window, find the list of **CMakePredefinedTargets** under **ALL_BUILD**, **INSTALL** etc, in the **Solution Explorer** window (highlighted in **Figure 4**)
+- right-click **INSTALL**, left click **Build**
+5. Confirm that the `ofsplitwindow` executable is in `[OF_FOLDER]\OpenFrames-Windows-install\bin` (see **Figure 5**)
+
+**Figure 4** : MS Visual Studio
+![MS Visual Studio](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
+
+**Figure 5** : Browse to locate `ofsplitwindow`
+![Browse to locate ofsplitwindow](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
 
