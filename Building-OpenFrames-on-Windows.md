@@ -68,4 +68,7 @@ In CMake:
 **Figure 2**
 ![Figure 2](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage3.png)
 
+*Note: If you get a CMake error **OpenSceneGraph NOT FOUND**, make sure you specified `OSG_DIR` correctly (Step 3 above).*
+
+*Note: If you get a CMake warning **Open Motif NOT FOUND**, see below to set the path to `libXm` if you want to build the Winteracter demo.*
 
