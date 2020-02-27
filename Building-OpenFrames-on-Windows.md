@@ -66,6 +66,6 @@ In CMake:
 ![Figure 1](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage2.png)
 
 **Figure 2**
-![]()
+![Figure 2](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage3.png)
 
 
