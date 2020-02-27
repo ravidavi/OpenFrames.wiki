@@ -33,8 +33,8 @@ a command line linux style shell and with git support or GUI based (runs over in
 - download the latest static library for your architecture (32 or 64-bit) and place it in a convenient location
 - it is recommended to place it in the Winteracter lib directory (e.g. `lib.ifi64`) next to the existing Winteracter libraries
 
-### Download OpenFrames
-- get the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
+### OpenFrames
+- download the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
 - when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
 - the root OpenFrames folder will be referred to as `[OF_FOLDER]` on this page
 
