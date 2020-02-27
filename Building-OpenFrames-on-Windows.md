@@ -20,7 +20,7 @@ a GUI git and mercurial client
 - [Git for Windows](https://git-for-windows.github.io/) :
 a command line linux style shell and with git support or GUI based (runs over included MINGW)
 
-### [CMAKE](http://cmake.org/)
+### [CMake](http://cmake.org/)
 - used to generate build system
 - used 3.12 as tested
 
