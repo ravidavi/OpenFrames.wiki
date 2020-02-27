@@ -116,7 +116,7 @@ In System Properties:
 7. Click **OK** to close the **Environment Variables** dialog
 8. Open a new terminal (so the above changes can take effect), change directory to `[OF_FOLDER]\OpenFrames-Windows-install\bin` and type `ofsplitwindow`. It should bring up a window where the top half has satellites orbiting the Earth, and the bottom half has a 3D time-history plot of one of the satellites.
 
-**Figure 6** : Environment Variables
+**Figure 6** : Environment Variables <br>
 ![Environment Variables](https://github.com/ravidavi/OpenFrames/wiki/images/envVar.png)
 
 **Figure 7** : Environment Variables
