@@ -63,7 +63,7 @@ In CMake:
 - click **Finish**
 
 **Figure 1**
-![Figure 1]()
+![Figure 1](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage2.png)
 
 **Figure 2**
 ![]()
