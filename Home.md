@@ -6,9 +6,9 @@ This wiki is currently under construction. Please check back soon!
 - [OpenFrames Doxygen Files](http://openframes.sourceforge.net/html/index.html)
 
 ## Build Instructions
-- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames)
-- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames)
-- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames)
+- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Windows)
+- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Mac)
+- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Linux)
 
 ## Programming Tutorials
 - [Writing Your First OpenFrames Program]()
