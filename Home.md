@@ -7,8 +7,8 @@ This wiki is currently under construction. Please check back soon!
 
 ## Build Instructions
 - [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Windows)
-- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Mac)
-- [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Linux)
+- [Building OpenFrames on Mac](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Mac)
+- [Building OpenFrames on Linux](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Linux)
 
 ## Programming Tutorials
 - [Writing Your First OpenFrames Program]()
