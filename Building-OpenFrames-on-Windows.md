@@ -62,13 +62,32 @@ In CMake:
 - check **Use default native compiler** (See **Figure 2**)
 - click **Finish**
 
-**Figure 1**
-![Figure 1](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage2.png)
+**Figure 1** : CMake GUI
+![CMake GUI](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage2.png)
 
-**Figure 2**
-![Figure 2](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage3.png)
+**Figure 2** : CMake Specifications
+![CMake Specifications](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage3.png)
 
 *Note: If you get a CMake error **OpenSceneGraph NOT FOUND**, make sure you specified `OSG_DIR` correctly (Step 3 above).*
 
 *Note: If you get a CMake warning **Open Motif NOT FOUND**, see below to set the path to `libXm` if you want to build the Winteracter demo.*
+
+6. Set CMake variables
+- the configure process sets up build variables that can be modified before generating the actual build system
+- the variable list can be organized by clicking the **Grouped** button. Set the following variables: (See Figure 3)
+    - `CMAKE_INSTALL_PREFIX` = `[OF-Folder]\OpenFrames-Windows-install`
+    - Select `OF_FORTRAN_MODULE` to build the Fortran interface and Winteracter example
+    - (Optional) Use `CMAKE_LIBRARY_PATH` to specify the directory containing Open Motif (`libXm`) if you are building the Winteracter example, only needed if you did NOT place `libXm` next to the installed Winteracter libraries
+
+7. Finally, create the build system
+- press the **Configure** button again to enable the variable changes you just made
+- press the **Generate** button to create the build system
+- exit CMake
+
+**Figure 3** : CMake Variables
+![CMake Variables](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
+
+# Step 3: Build and Install OpenFrames
+
+
 
