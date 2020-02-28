@@ -20,7 +20,7 @@ a GUI git and mercurial client
 - [Git for Windows](https://git-for-windows.github.io/) :
 a command line linux style shell and with git support or GUI based (runs over included MINGW)
 
-### [CMAKE](http://cmake.org/)
+### [CMake](http://cmake.org/)
 - used to generate build system
 - used 3.12 as tested
 
@@ -33,8 +33,8 @@ a command line linux style shell and with git support or GUI based (runs over in
 - download the latest static library for your architecture (32 or 64-bit) and place it in a convenient location
 - it is recommended to place it in the Winteracter lib directory (e.g. `lib.ifi64`) next to the existing Winteracter libraries
 
-### Download OpenFrames
-- get the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
+### OpenFrames
+- download the [OpenFrames repository](https://github.com/ravidavi/OpenFrames/archive/develop.zip)
 - when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
 - the root OpenFrames folder will be referred to as `[OF_FOLDER]` on this page
 
@@ -116,7 +116,7 @@ In System Properties:
 7. Click **OK** to close the **Environment Variables** dialog
 8. Open a new terminal (so the above changes can take effect), change directory to `[OF_FOLDER]\OpenFrames-Windows-install\bin` and type `ofsplitwindow`. It should bring up a window where the top half has satellites orbiting the Earth, and the bottom half has a 3D time-history plot of one of the satellites.
 
-**Figure 6** : Environment Variables
+**Figure 6** : Environment Variables <br>
 ![Environment Variables](https://github.com/ravidavi/OpenFrames/wiki/images/envVar.png)
 
 **Figure 7** : Environment Variables
