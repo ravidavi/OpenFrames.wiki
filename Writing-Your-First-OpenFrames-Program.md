@@ -1,7 +1,9 @@
 This tutorial gives step-by-step instructions for writing a simple OpenFrames program for execution on Windows. The code in this tutorial was built with the following tools:
+
 - Windows 10 (version 1803, build no. 17134.228)
 - CMake (version 3.10.3)
 - Visual Studio 2013 (version 12.0.40629.00, update 5, which uses .NET Framework version 4.7.03056). 
+
 CMake (see [CMake documentation](https://cmake.org/documentation/)) is a cross-platform tool that is used here to generate a Visual Studio solution `.sln` file. Visual Studio is then used to compile the program into an executable binary. Successful results may be possible with other versions of these tools; we will supplement the tutorial with more information as our testing expands.
 
 There are seven basic steps involved in making an OpenFrames program. The first step is to write a program that uses OpenFrames functionality. The short program below is an example. It draws a single Reference Frame, as shown in the image below. A Reference Frame and any associated content (e.g. geometric models, or text) is a basic component of the OpenFrames package.
@@ -81,6 +83,21 @@ The name of the folder should be put in the place where "Tutorial1" appears abov
 
 In Step 4 of the overall process, CMake is used to generate a new Visual Studio solution file. As shown here.
 
-![Tut2-2-50]()
+![Tut1-4-3-composite-60-2](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-4-3-composite-60-2.jpg)
 
+The **Generate** button, circled in red, should be clicked to produce a new Visual Studio solution file. The latter will contain **Tutorial1** as a distinct project.
+
+The new solution file will be located in whatever folder has been specified to CMake in the **Where to build the binaries** line, as can be seen in the above figure. It will be named `OpenFrames.sln`. When it is opened in Visual Studio, the Solution Explorer in this case should show Tutorial1 as a distinct project.
+
+![Tut1-4-Solution-60](/https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-4-Solution-60.jpg)
+
+To confirm that everything is working as expected, you can open the project and build the tutorial, as show here:
+
+![Tut1-5-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-5-60.jpg)
+
+When the application finishes compiling you should install the binary into the folder that holds all the executables; this is done by right-clicking on the **INSTALL** target and selecting **Build**.
+
+![Tut1-6-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-6-60.jpg)
+
+The binary, `Tutorial1.exe` in this case, can then be found in the folder `[OF_FOLDER]\OpenFrames-Windows-install\bin\` that contains all the other executables in the solution. The final step of this tutorial is to cd into that folder and run the example by typing `.\Tutorial1.exe` (followed by the Enter key). The first figure of this tutorial should then appear on-screen in a popup.
 
