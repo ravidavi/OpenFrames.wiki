@@ -1,4 +1,8 @@
-This tutorial gives step-by-step instructions for writing a simple OpenFrames program for execution on Windows. The code in this tutorial was built with the following tools: Windows 10 (version 1803, build no. 17134.228); CMake (version 3.10.3); and Visual Studio 2013 (version 12.0.40629.00, update 5, which uses .NET Framework version 4.7.03056). CMake (see [CMake documentation](https://cmake.org/documentation/)) is a cross-platform tool that is used here to generate a Visual Studio solution (.sln) file. Visual Studio is then used to compile the program into an executable binary. Successful results may be possible with other versions of these tools; we will supplement the tutorial with more information as our testing expands.
+This tutorial gives step-by-step instructions for writing a simple OpenFrames program for execution on Windows. The code in this tutorial was built with the following tools:
+- Windows 10 (version 1803, build no. 17134.228)
+- CMake (version 3.10.3)
+- Visual Studio 2013 (version 12.0.40629.00, update 5, which uses .NET Framework version 4.7.03056). 
+CMake (see [CMake documentation](https://cmake.org/documentation/)) is a cross-platform tool that is used here to generate a Visual Studio solution `.sln` file. Visual Studio is then used to compile the program into an executable binary. Successful results may be possible with other versions of these tools; we will supplement the tutorial with more information as our testing expands.
 
 There are seven basic steps involved in making an OpenFrames program. The first step is to write a program that uses OpenFrames functionality. The short program below is an example. It draws a single Reference Frame, as shown in the image below. A Reference Frame and any associated content (e.g. geometric models, or text) is a basic component of the OpenFrames package.
 
@@ -61,17 +65,17 @@ int main()
 }
 ```
 
-![Tut1-1-50]()
+![Tut1-1-50](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-1-50.jpg)
 
 The short length of the example file gives an idea of OpenFrames ease-of-use.
 
 For reasons discussed further below, it is convenient to place the code for a standalone OpenFrames application into a folder of its own. Here that has been done by placing the file "Tutorial1.cpp" in a folder called `[OF_FOLDER]\Demos\CPP\Tutorial1\`.
 
-![Tut2-2-50]()
+![Tut1-2-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-2-60.jpg)
 
 In addition to the source-code file, a file named "CMakeLists.txt" should be placed in the folder. There is one such file in all of the folders in "install-dir"\Demos\CPP\. For the most part, these files only differ by a single "SET" assignment line, shown here:
 
-![Tut2-2-50]()
+![Tut1-3-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-3-60.jpg)
 
 The name of the folder should be put in the place where "Tutorial1" appears above. This specification is used by the CMake application to build a separate executable from all of the others in the various folders in "install-dir"\Demos\CPP\.
 
