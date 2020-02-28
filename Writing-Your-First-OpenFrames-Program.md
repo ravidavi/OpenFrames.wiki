@@ -71,15 +71,15 @@ int main()
 
 The short length of the example file gives an idea of OpenFrames ease-of-use.
 
-For reasons discussed further below, it is convenient to place the code for a standalone OpenFrames application into a folder of its own. Here that has been done by placing the file "Tutorial1.cpp" in a folder called `[OF_FOLDER]\Demos\CPP\Tutorial1\`.
+For reasons discussed further below, it is convenient to place the code for a standalone OpenFrames application into a folder of its own. Here that has been done by placing the file `Tutorial1.cpp` in a folder called `[OF_FOLDER]\Demos\CPP\Tutorial1\`.
 
 ![Tut1-2-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-2-60.jpg)
 
-In addition to the source-code file, a file named "CMakeLists.txt" should be placed in the folder. There is one such file in all of the folders in "install-dir"\Demos\CPP\. For the most part, these files only differ by a single "SET" assignment line, shown here:
+In addition to the source-code file, a file named `CMakeLists.txt` should be placed in the folder. There is one such file in all of the folders in `[OF_FOLDER]\Demos\CPP\`. For the most part, these files only differ by a single **SET** assignment line, shown here:
 
 ![Tut1-3-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-3-60.jpg)
 
-The name of the folder should be put in the place where "Tutorial1" appears above. This specification is used by the CMake application to build a separate executable from all of the others in the various folders in "install-dir"\Demos\CPP\.
+The name of the folder should be put in the place where **Tutorial1** appears above. This specification is used by the CMake application to build a separate executable from all of the others in the various folders in `[OF_FOLDER]\Demos\CPP\`.
 
 In Step 4 of the overall process, CMake is used to generate a new Visual Studio solution file. As shown here.
 
@@ -89,7 +89,7 @@ The **Generate** button, circled in red, should be clicked to produce a new Visu
 
 The new solution file will be located in whatever folder has been specified to CMake in the **Where to build the binaries** line, as can be seen in the above figure. It will be named `OpenFrames.sln`. When it is opened in Visual Studio, the Solution Explorer in this case should show Tutorial1 as a distinct project.
 
-![Tut1-4-Solution-60](/https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-4-Solution-60.jpg)
+![Tut1-4-Solution-60](https://github.com/ravidavi/OpenFrames/wiki/images/Tut1-4-Solution-60.jpg)
 
 To confirm that everything is working as expected, you can open the project and build the tutorial, as show here:
 
