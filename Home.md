@@ -11,6 +11,6 @@ This wiki is currently under construction. Please check back soon!
 - [Building OpenFrames on Linux](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Linux)
 
 ## Programming Tutorials
-- [Writing Your First OpenFrames Program]()
+- [Writing Your First OpenFrames Program](https://github.com/ravidavi/OpenFrames/wiki/Writing-Your-First-OpenFrames-Program)
 - [Loading Object Models into OpenFrames]()
 - [HUD-type Text in OpenFrames]()
