@@ -72,7 +72,7 @@ In CMake:
 6. Set CMake variables
 - the configure process sets up build variables that can be modified before generating the actual build system
 - the variable list can be organized by clicking the **Grouped** button. Set the following variables: (See Figure 3)
-    - `CMAKE_INSTALL_PREFIX` = `[OF_FOLDER]\OpenFrames-Mac-install`
+    - `CMAKE_INSTALL_PREFIX` = `[OF_FOLDER]\OpenFrames-Darwin-install`
     - Select `OF_FORTRAN_MODULE` to build the Fortran interface and Winteracter example
     - (Optional) Use `CMAKE_LIBRARY_PATH` to specify the directory containing Open Motif (`libXm`) if you are building the Winteracter example, only needed if you did NOT place `libXm` next to the installed Winteracter libraries
 
@@ -85,7 +85,7 @@ In CMake:
 ![CMake Variables](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
 
 # Step 3: Build and Install OpenFrames
-In terminal:
+In Terminal:
 
 1. Go to the `[OF_FOLDER]\X11-build` folder.
 2. Type `make` or `make -j N` where `N` is the number of cores your computer has.
@@ -93,7 +93,7 @@ In terminal:
 4. Confirm that the `test1` executable is in `[OF_FOLDER]/X-11-Darwin-install/bin`
 
 # Step 4: Test OpenFrames
-In terminal:
+In Terminal:
 
 1. Add the following to your `.bash_profile` (or equivalent) login file:
 ```bash
@@ -104,5 +104,5 @@ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$OF_ROOT/lib
 3. Go to the `OpenFrames-Darwin-install/bin` folder and type `./test1`
 4. XQuartz will launch (if not already running), and an OpenFrames expample should run.
 
-Congratulations, OpenFrames is now build and installed.
+Congratulations, OpenFrames is now built and installed.
 

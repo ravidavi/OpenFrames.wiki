@@ -122,5 +122,5 @@ In System Properties:
 **Figure 7** : Environment Variables
 ![Environment Variables](https://github.com/ravidavi/OpenFrames/wiki/images/envVar2.png)
 
-Congratulations, OpenFrames is now build and installed.
+Congratulations, OpenFrames is now built and installed.
 
