@@ -12,7 +12,7 @@ Below are step-by-step instructions on how to perform the aforementioned steps a
 
 # Step 1: Dependencies
 ### [OpenSceneGraph](http://www.openscenegraph.org/)
-- [Building OpenSceneGraph in Windows wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Mac/)
+- [Building OpenSceneGraph in Mac wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Mac/)
 
 ### [CMake](http://cmake.org/)
 - used to generate build system
