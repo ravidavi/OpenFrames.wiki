@@ -63,6 +63,8 @@ In Terminal:
 - press `[q]` to quit
 8. `cmake ..`
 
+---
+
 # Step 3: Build and Install OpenFrames
 In Terminal:
 
@@ -70,6 +72,8 @@ In Terminal:
 2. Type `make` or `make -j N` where `N` is the number of cores your computer has.
 3. Type `make install` to install the compiled OpenFrames into the `[OF_FOLDER]\OpenFrames-Linux-install` folder
 4. Confirm that the `test1` executable is in `[OF_FOLDER]/OpenFrames-Linux-install/bin`
+
+---
 
 # Step 4: Test OpenFrames
 In Terminal:
