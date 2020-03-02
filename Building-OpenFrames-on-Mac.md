@@ -10,6 +10,8 @@ The first two steps are generally "one-time" processes that are performed immedi
 
 Below are step-by-step instructions on how to perform the aforementioned steps along with the background requirements that are needed before beginning.
 
+---
+
 # Step 1: Dependencies
 ### [OpenSceneGraph](http://www.openscenegraph.org/)
 - [Building OpenSceneGraph in Mac wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Mac/)
@@ -34,6 +36,7 @@ Below are step-by-step instructions on how to perform the aforementioned steps a
 - when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
 - the root OpenFrames folder will be referred to as `[OF_FOLDER]` on this page
 
+---
 
 # Step 2: Setup OpenFrames Build System
 The following steps correspond to the numbered arrows in **Figure 1** below.
@@ -84,6 +87,8 @@ In CMake:
 **Figure 3** : CMake Variables
 ![CMake Variables](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
 
+---
+
 # Step 3: Build and Install OpenFrames
 In Terminal:
 
@@ -91,6 +96,8 @@ In Terminal:
 2. Type `make` or `make -j N` where `N` is the number of cores your computer has.
 3. Type `make install` to install the compiled OpenFrames into the `[OF_FOLDER]\OpenFrames-Darwin-install` folder
 4. Confirm that the `test1` executable is in `[OF_FOLDER]/X-11-Darwin-install/bin`
+
+---
 
 # Step 4: Test OpenFrames
 In Terminal:

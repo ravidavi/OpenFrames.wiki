@@ -10,6 +10,8 @@ The first two steps are generally "one-time" processes that are performed immedi
 
 Below are step-by-step instructions on how to perform the aforementioned steps along with the background requirements that are needed before beginning.
 
+---
+
 # Step 1: Dependencies
 ### [OpenSceneGraph](http://www.openscenegraph.org/)
 - [Building OpenSceneGraph in Windows wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Windows/)
@@ -38,6 +40,7 @@ a command line linux style shell and with git support or GUI based (runs over in
 - when checking out, ensure you have selected the "develop" branch instead of the "Master" branch
 - the root OpenFrames folder will be referred to as `[OF_FOLDER]` on this page
 
+---
 
 # Step 2: Setup OpenFrames Build System
 The following steps correspond to the numbered arrows in **Figure 1** below.
@@ -87,6 +90,8 @@ In CMake:
 **Figure 3** : CMake Variables
 ![CMake Variables](https://github.com/ravidavi/OpenFrames/wiki/images/CMakeImage4.png)
 
+---
+
 # Step 3: Build and Install OpenFrames
 In Visual Studio (See **Figure 4**)
 
@@ -103,6 +108,8 @@ In Visual Studio (See **Figure 4**)
 
 **Figure 5** : Browse to locate `ofsplitwindow`
 ![Browse to locate ofsplitwindow](https://github.com/ravidavi/OpenFrames/wiki/images/testOF2.png)
+
+---
 
 # Step 4: Test OpenFrames
 In System Properties:
