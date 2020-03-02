@@ -5,7 +5,7 @@ This wiki is currently under construction. Please check back soon!
 ## Documentation
 - [OpenFrames Doxygen Files](http://openframes.sourceforge.net/html/index.html)
 
-## Building OpenSceneGraph (Open Frames Dependency)
+## Building OpenSceneGraph (OpenFrames Dependency)
 - [Building OpenSceneGraph on Windows]()
 - [Building OpenSceneGraph on Mac]()
 - [Building OpenSceneGraph on Ubuntu]()
