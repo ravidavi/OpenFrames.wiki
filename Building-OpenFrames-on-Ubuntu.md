@@ -46,7 +46,7 @@ In Terminal:
 3. `mkdir install`
 4. `cd build`
 5. `cmake ..`
-6. `ccmake -D OSG_DIR:PATH=[OSG_FOLDER]\install -D CMAKE_CXX_STANDARD=11`
+6. `ccmake -D OSG_DIR:PATH=[OSG_FOLDER]\install -D CMAKE_CXX_STANDARD=11 .`
 - this is a Terminal based cmake that displays information in a textual based interface
 - `CMAKE_INSTALL_PREFIX` = `\[OF_FOLDER]\install`
 - press `[c]` to configure
@@ -63,6 +63,8 @@ In Terminal:
 - press `[q]` to quit
 8. `cmake ..`
 
+
+^^ add reference
 ---
 
 # Step 3: Build and Install OpenFrames
