@@ -72,3 +72,5 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$OSG_ROOT/lib
 
 Congratulations, OpenSceneGraph is now built and installed; ready for use with OpenFrames!
 
+### Further Testing
+- Download the resources from [here](http://www.openscenegraph.org/index.php/download-section/data)
