@@ -45,13 +45,13 @@ In Terminal:
 3. `mkdir install`
 4. `cd build`
 5. `cmake ..`
-6. `ccmake -D OSG_DIR:PATH=[OSG_FOLDER]\install -D CMAKE_CXX_STANDARD=11 .`
+6. `ccmake .` or `cmake-gui .`
 - this is a Terminal based cmake that displays information in a textual based interface
-- `CMAKE_INSTALL_PREFIX` = `\[OF_FOLDER]\install`
+- `CMAKE_INSTALL_PREFIX` = `[OF_FOLDER]/install`
 - press `[c]` to configure
 - if any `XXX_LIBRARY` file path is not found, edit the entry
     - may require the advanced mode edit
-    - `XXX_LIBRARY` = `\[OSG_FOLDER]\install\lib64\<filename>.so`
+    - `XXX_LIBRARY` = `[OSG_FOLDER]/install/lib64/<filename>.so`
     - see reference below
     - press `[c]` to configure
 - press `[q]` to quit
@@ -69,10 +69,10 @@ In Terminal:
 # Step 3: Build and Install OpenFrames
 In Terminal:
 
-1. Go to the `[OF_FOLDER]\build` folder.
+1. Go to the `[OF_FOLDER]/build` folder.
 2. Type `make` or `make -j N` where `N` is the number of cores your computer has.
 3. Type `make install` to install the compiled OpenFrames into the `[OF_FOLDER]\OpenFrames-Linux-install` folder
-4. Confirm that the `test1` executable is in `[OF_FOLDER]/OpenFrames-Linux-install/bin`
+4. Confirm that the `test1` executable is in `[OF_FOLDER]/install/bin`
 
 ---
 
