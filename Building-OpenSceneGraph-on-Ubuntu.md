@@ -54,7 +54,7 @@ In Terminal:
 In Terminal:
 
 1. `cd [OSG_FOLDER]/build` if you aren't already there
-2. `make`
+2. `make` or `make -j <NUMBER_OF_CORES>` if you know the number of cores your computer has
 3. `sudo make install` to install the compiled OpenSceneGraph into the `[OSG_FOLDER]/install` folder
 4. Confirm that the `osgversion` executable is in `[OSG_FOLDER]/install/bin`
 
