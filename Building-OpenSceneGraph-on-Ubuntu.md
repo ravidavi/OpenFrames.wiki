@@ -1,5 +1,5 @@
 # Dependencies
-`sudo snap install cmake`
+`sudo snap install cmake --classic`
 
 `sudo apt install cmake-curses-gui xorg openbox mesa* freeglut3 freeglut3-dev gcc`
 
