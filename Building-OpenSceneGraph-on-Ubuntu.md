@@ -36,13 +36,13 @@ In Terminal:
 4. `cd build`
 5. `cmake ..`
 6. `ccmake .` or `cmake-gui`
-- `ccmake` is a Terminal based cmake interface that displays information in a textual based interface
-- `CMAKE_INSTALL_PREFIX` = `[OSG_FOLDER]/install`
-- (Optional) `BUILD_OSG_EXAMPLES` = `ON`
-- press `[t]` to toggle advanced mode
-- certify that `OPENGL_INCLUDE_DIR`, `OPENGL_gl_LIBRARY`, and `OPENGL_glu_LIBRARY` were found as a result of `freeglut` install
-- press `[c]` to configure
-- press `[g]` to generate
+    - `ccmake` is a Terminal based cmake interface that displays information in a textual based interface
+    - `CMAKE_INSTALL_PREFIX` = `[OSG_FOLDER]/install`
+    - (Optional) `BUILD_OSG_EXAMPLES` = `ON`
+    - press `[t]` to toggle advanced mode
+    - certify that `OPENGL_INCLUDE_DIR`, `OPENGL_gl_LIBRARY`, and `OPENGL_glu_LIBRARY` were found as a result of `freeglut` install
+    - press `[c]` to configure
+    - press `[g]` to generate
 
 # Build OpenSceneGraph
 In Terminal:
