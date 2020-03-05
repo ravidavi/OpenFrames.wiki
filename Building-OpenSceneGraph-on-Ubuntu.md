@@ -74,3 +74,6 @@ Congratulations, OpenSceneGraph is now built and installed; ready for use with O
 
 ### Further Testing
 - Download the resources from [here](http://www.openscenegraph.org/index.php/download-section/data)
+- Unzip the files
+- `cd` to the unzipped directory
+- `osgviewer cow.osg` to run a demo visualization of a cow
