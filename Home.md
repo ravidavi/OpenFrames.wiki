@@ -13,7 +13,7 @@ This wiki is currently under construction. Please check back soon!
 
 ## Build Instructions
 - [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Windows)
-- [Building OpenFrames on Mac](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Mac)
+- [Building OpenFrames on Mac](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Mac) [NOT YET UPDATED!!!]
 - [Building OpenFrames on Ubuntu](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Ubuntu)
 <!-- - [Building OpenFrames on Centos]() -->
 
