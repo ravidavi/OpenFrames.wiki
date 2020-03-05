@@ -1,7 +1,9 @@
 # Dependencies
+`sudo snap install cmake`
+`sudo apt install cmake-curses-gui xorg openbox mesa* freeglut3 freeglut3-dev gcc`
 
 ### CMake
-- `sudo apt install cmake`
+- `sudo snap install cmake`
 - `sudo apt install cmake-curses-gui`
 
 ### X11
@@ -16,7 +18,7 @@
 ### GCC
 - `sudo apt install gcc`
 
-### (Optional) Qt 
+### (Optional) [Qt](https://www.qt.io/download-qt-installer) 
 - download `.run` installer
 - `chmod +x *.run` in the Terminal
 - `./<RUNFILE>.run`
