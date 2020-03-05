@@ -65,7 +65,7 @@ In Terminal:
 ```bash
 export OSG_ROOT=[OSG_FOLDER]/install
 export PATH=$PATH:$OSG_ROOT/bin
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:[OSG_FOLDER]/install/lib64
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$OSG_ROOT/lib
 ```
 2. `source ~/.bashrc`
 3. Run `osgversion` in the Terminal, it should tell you the version of OpenSceneGraph that you have installed
