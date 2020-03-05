@@ -14,7 +14,7 @@ Below are step-by-step instructions on how to perform the aforementioned steps a
 
 # Step 1: Dependencies
 ### [OpenSceneGraph](http://www.openscenegraph.org/)
-- [Building OpenSceneGraph in Ubuntu 16.04 wiki](https://sourceforge.net/p/openframes/wiki/Building%20OpenSceneGraph%20in%20Ubuntu%2016.04/)
+- [Building OpenSceneGraph in Ubuntu](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenSceneGraph-On-Ubuntu)
 
 ### [CMake](http://cmake.org/)
 `sudo apt install cmake`
