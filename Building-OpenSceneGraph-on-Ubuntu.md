@@ -47,10 +47,10 @@ In Terminal:
 # Build OpenSceneGraph
 In Terminal:
 
-1. cd `[OSG_FOLDER]/build` if you aren't already there
+1. `cd [OSG_FOLDER]/build` if you aren't already there
 2. `make`
 3. `make install` to install the compiled OpenSceneGraph into the `[OSG_FOLDER]/install` folder
-4. confirm that the `osgversion` executable is in `[OSG_FOLDER]/install/bin`
+4. Confirm that the `osgversion` executable is in `[OSG_FOLDER]/install/bin`
 
 # Test OpenSceneGraph
 In Terminal:
