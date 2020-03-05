@@ -10,6 +10,8 @@ The first two steps are generally "one-time" processes that are performed immedi
 
 Below are step-by-step instructions on how to perform the aforementioned steps along with the background requirements that are needed before beginning.
 
+This tutorial was most recently tested and run on `Ubuntu 18.04.1`
+
 ---
 
 # Step 1: Dependencies
@@ -50,7 +52,7 @@ In Terminal:
 4. `cd build`
 5. `cmake ..`
 6. `ccmake .` or `cmake-gui .`
-    - this is a Terminal based cmake that displays information in a textual based interface
+    - this is a Terminal/GUI based cmake that displays information in a textual/graphical based interface
     - `CMAKE_INSTALL_PREFIX` = `[OF_FOLDER]/install`
     - press `[c]` to configure
     - if any `XXX_LIBRARY` file path is not found, edit the entry
@@ -81,7 +83,9 @@ In Terminal:
 
 1. Add the following lines to your `.bashrc`
 ```bash
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:[OF_FOLDER]/install/lib
+export OF_ROOT=[OF_FOLDER]/install
+export PATH=$PATH:$OF_ROOT/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$OF_ROOT/lib
 ```
 2. Download and unzip the [OpenSceneGraph Data Resources](http://www.openscenegraph.org/index.php/download-section/data) if you haven't already from installing OpenSceneGraph
 3. `cd <UNZIPPED_OSG_FOLDER>`
