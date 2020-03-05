@@ -19,5 +19,5 @@ This wiki is currently under construction. Please check back soon!
 
 ## Programming Tutorials
 - [Writing Your First OpenFrames Program](https://github.com/ravidavi/OpenFrames/wiki/Writing-Your-First-OpenFrames-Program)
-- [Loading Object Models into OpenFrames]()
-- [HUD-type Text in OpenFrames]()
+<!-- - [Loading Object Models into OpenFrames]()
+- [HUD-type Text in OpenFrames]() -->
