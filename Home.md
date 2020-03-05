@@ -6,10 +6,10 @@ This wiki is currently under construction. Please check back soon!
 - [OpenFrames Doxygen Files](http://openframes.sourceforge.net/html/index.html)
 
 ## Building OpenSceneGraph (OpenFrames Dependency)
-- [Building OpenSceneGraph on Windows]()
-- [Building OpenSceneGraph on Mac]()
+<!-- - [Building OpenSceneGraph on Windows]()
+- [Building OpenSceneGraph on Mac]() -->
 - [Building OpenSceneGraph on Ubuntu](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenSceneGraph-on-Ubuntu)
-- [Building OpenSceneGraph on Centos]()
+<!-- - [Building OpenSceneGraph on Centos]() -->
 
 ## Build Instructions
 - [Building OpenFrames on Windows](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenFrames-on-Windows)
