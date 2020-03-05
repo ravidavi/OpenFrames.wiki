@@ -5,7 +5,7 @@
 - `sudo apt install cmake-curses-gui`
 
 ### X11
-- `sudo apt install xorg`
+- `sudo apt install xorg openbox`
 
 ### Mesa 3D
 - required OpenGL libraries
