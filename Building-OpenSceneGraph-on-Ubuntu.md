@@ -30,7 +30,7 @@
 - Qt install path with be referred to as `[QT_ROOT]` by this wiki
 
 # Download OpenSceneGraph
-- `git clone https://github.com/openscenegraph/OpenSceneGraph.git --branch OpenSceneGraph-X.X.X`
+- `git clone https://github.com/openscenegraph/OpenSceneGraph.git --branch OpenSceneGraph-X.X.X` where `X.X.X` is replaced by the latest stable tag under **Branch > Tags** on Github
 - the root OpenSceneGraph directory will be referred to as `[OSG_ROOT]` by this wiki
 
 # Setup OpenSceneGraph Build System
