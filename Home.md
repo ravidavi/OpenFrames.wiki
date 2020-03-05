@@ -8,7 +8,7 @@ This wiki is currently under construction. Please check back soon!
 ## Building OpenSceneGraph (OpenFrames Dependency)
 - [Building OpenSceneGraph on Windows]()
 - [Building OpenSceneGraph on Mac]()
-- [Building OpenSceneGraph on Ubuntu](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenSceneGraph-on-Ubuntu
+- [Building OpenSceneGraph on Ubuntu](https://github.com/ravidavi/OpenFrames/wiki/Building-OpenSceneGraph-on-Ubuntu)
 - [Building OpenSceneGraph on Centos]()
 
 ## Build Instructions
