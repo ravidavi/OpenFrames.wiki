@@ -20,7 +20,7 @@
 - download `.run` installer
 - `chmod +x *.run` in the Terminal
 - `./<RUNFILE>.run`
-- follow instructions to install
+- follow on-screen instructions to install
 - Qt install path with be referred to as `[QT_ROOT]` by this wiki
 
 # Download OpenSceneGraph
