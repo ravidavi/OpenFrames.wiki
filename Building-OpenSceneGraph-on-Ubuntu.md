@@ -1,5 +1,5 @@
 # Dependencies
-`sudo apt install build-essential cmake cmake-curses-gui mesa* freeglut3 freeglut3-dev gcc git`
+`sudo apt install build-essential git cmake cmake-curses-gui mesa-common-dev freeglut3-dev`
 
 ### Development
 - `sudo apt install build-essential`
