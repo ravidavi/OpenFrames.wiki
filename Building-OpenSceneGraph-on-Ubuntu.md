@@ -1,5 +1,5 @@
 # Dependencies
-`sudo apt install build-essential git cmake cmake-curses-gui mesa-common-dev freeglut3-dev`
+The following dependencies are needed to build OpenSceneGraph and its associated plugins
 
 ### Development
 - `sudo apt install build-essential`
@@ -9,11 +9,16 @@
 
 ### CMake
 - `sudo apt install cmake`
-- `sudo apt install cmake-curses-gui`
+- `sudo apt install cmake-qt-gui` (for cmake-gui, an easy-to-use cmake GUI)
+  - Alternatively, `sudo apt install cmake-curses-gui` (for ccmake, a text-based cmake UI)
 
 ### OpenGL
 - `sudo apt install mesa-common-dev`
 - `sudo apt install freeglut3-dev`
+
+### Font and Image loading
+- `sudo apt install libfreetype6-dev fonts-liberation`
+- `sudo apt install libpng-dev libjpeg-dev libtiff-dev`
 
 ### (Optional) [Qt](https://www.qt.io/download-qt-installer) 
 - download `.run` installer
@@ -34,14 +39,12 @@ In Terminal:
 3. `mkdir install`
 4. `cd build`
 5. `cmake ..`
-6. `ccmake .` or `cmake-gui`
-    - `ccmake` is a Terminal based cmake interface that displays information in a textual based interface
-    - `CMAKE_INSTALL_PREFIX` = `[OSG_FOLDER]/install`
+6. `cmake-gui` (alternatively `ccmake .`)
+    - Enable "Grouped" and "Advanced" options
+    - Set `CMAKE_INSTALL_PREFIX` = `[OSG_FOLDER]/install`
     - (Optional) `BUILD_OSG_EXAMPLES` = `ON`
-    - press `[t]` to toggle advanced mode
-    - certify that `OPENGL_INCLUDE_DIR`, `OPENGL_gl_LIBRARY`, and `OPENGL_glu_LIBRARY` were found as a result of `freeglut` install
-    - press `[c]` to configure
-    - press `[g]` to generate
+    - Ensure that `OPENGL_INCLUDE_DIR`, `OPENGL_gl_LIBRARY`, and `OPENGL_glu_LIBRARY` were found
+    - Configure, then Generate
 
 # Build OpenSceneGraph
 In Terminal:
@@ -69,4 +72,4 @@ Congratulations, OpenSceneGraph is now built and installed; ready for use with O
 - Download the resources from [here](http://www.openscenegraph.org/index.php/download-section/data)
 - Unzip the files
 - `cd` to the unzipped directory
-- `osgviewer cow.osg` to run a demo visualization of a cow
+- `osgviewer cow.osg --window 0 0 640 480` to run a demo visualization of a cow
