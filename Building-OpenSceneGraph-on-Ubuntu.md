@@ -1,26 +1,19 @@
 # Dependencies
-`sudo snap install cmake --classic`
+`sudo apt install build-essential cmake cmake-curses-gui mesa* freeglut3 freeglut3-dev gcc git`
 
-`sudo apt install cmake-curses-gui xorg openbox mesa* freeglut3 freeglut3-dev gcc git`
+### Development
+- `sudo apt install build-essential`
 
 ### Git
 - `sudo apt install git`
 
 ### CMake
-- `sudo snap install cmake --classic`
+- `sudo apt install cmake`
 - `sudo apt install cmake-curses-gui`
 
-### X11
-- `sudo apt install xorg openbox`
-
-### Mesa 3D
-- required OpenGL libraries
-- `sudo apt install mesa*`
-- `sudo apt install freeglut3`
+### OpenGL
+- `sudo apt install mesa-common-dev`
 - `sudo apt install freeglut3-dev`
-
-### GCC
-- `sudo apt install gcc`
 
 ### (Optional) [Qt](https://www.qt.io/download-qt-installer) 
 - download `.run` installer
